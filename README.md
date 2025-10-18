@@ -1,0 +1,2 @@
+# KJS-typing-
+just type
